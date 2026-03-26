@@ -1,6 +1,6 @@
-PWD c:\Users\Rami\Downloads\PFE\CV\CV template
+PWD c:\Users\Rami\Downloads\PFE\CV\CV Rami
 INPUT C:\Users\Rami\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\Rami\Downloads\PFE\CV\CV template\cv.tex
+INPUT c:\Users\Rami\Downloads\PFE\CV\CV Rami\cv.tex
 OUTPUT cv.log
 INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls

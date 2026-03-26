@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.3)  16 MAR 2026 23:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.3)  23 MAR 2026 03:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -607,15 +607,15 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(29.87721pt, 537.75343pt, 29.87723pt)
-* v-part:(T,H,B)=(33.80392pt, 760.53699pt, 50.70593pt)
+* h-part:(L,W,R)=(20.91496pt, 555.67793pt, 20.91498pt)
+* v-part:(T,H,B)=(23.66379pt, 785.88737pt, 35.49568pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=537.75343pt
-* \textheight=760.53699pt
-* \oddsidemargin=-42.39278pt
-* \evensidemargin=-42.39278pt
-* \topmargin=-75.46606pt
+* \textwidth=555.67793pt
+* \textheight=785.88737pt
+* \oddsidemargin=-51.35503pt
+* \evensidemargin=-51.35503pt
+* \topmargin=-85.6062pt
 * \headheight=12.0pt
 * \headsep=25.0pt
 * \topskip=11.0pt
@@ -654,37 +654,32 @@ Package hyperref Info: Link coloring ON on input line 133.
 \openout4 = `"cv FR.out"'.
 
  (C:\Users\Rami\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomebrands0.fd) (C:\Users\Rami\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree1.fd) (C:\Users\Rami\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree2.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 169--173
+Underfull \hbox (badness 10000) in paragraph at lines 163--167
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 174--178
+Underfull \hbox (badness 10000) in paragraph at lines 168--172
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 179--182
+Underfull \hbox (badness 10000) in paragraph at lines 173--177
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 183--186
+Underfull \hbox (badness 10000) in paragraph at lines 181--184
 
  []
 
 
-Overfull \hbox (2.43333pt too wide) in paragraph at lines 190--201
- []
- []
+Underfull \hbox (badness 10000) in paragraph at lines 187--191
 
-
-Overfull \hbox (2.43333pt too wide) in paragraph at lines 190--201
- []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 190--201
+Underfull \hbox (badness 10000) in paragraph at lines 194--197
 
  []
 
@@ -704,15 +699,15 @@ Package logreq Info: Writing requests to '"cv FR".run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 20786 strings out of 468130
- 379407 string characters out of 5431117
- 1238091 words of memory out of 5000000
- 49197 multiletter control sequences out of 15000+600000
+ 20784 strings out of 468130
+ 379391 string characters out of 5431117
+ 1238093 words of memory out of 5000000
+ 49195 multiletter control sequences out of 15000+600000
  632048 words of font info for 57 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  63i,9n,71p,1239b,803s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Rami\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb><C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on "cv FR.pdf" (1 page, 126698 bytes).
+Output written on "cv FR.pdf" (1 page, 127277 bytes).
 PDF statistics:
  91 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)

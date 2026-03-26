@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber cv"] 1761046144.97206 "cv.bcf" "cv.bbl" "cv" 1761046229.38423 0
-  "cv.bcf" 1761046229 108108 206b9afe324a5c6460804ea9f1d5dfae "pdflatex"
+["biber cv"] 1761046144.97206 "cv.bcf" "cv.bbl" "cv" 1774231318.972 0
+  "cv.bcf" 1774231318 108108 206b9afe324a5c6460804ea9f1d5dfae "pdflatex"
   (generated)
   "cv.bbl"
   "cv.blg"
   (rewritten before read)
-["pdflatex"] 1761046228.15242 "c:/Users/Rami/Downloads/PFE/CV/CV template/cv.tex" "cv.pdf" "cv" 1761046229.38496 0
-  "C:/Users/Rami/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1760960834 83609 ebbc432e6cbbb238d39535255db2c8bd ""
+["pdflatex"] 1774231317.78795 "c:/Users/Rami/Downloads/PFE/CV/CV Rami/cv.tex" "cv.pdf" "cv" 1774231318.97277 0
+  "C:/Users/Rami/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1771271733 83609 ebbc432e6cbbb238d39535255db2c8bd ""
   "C:/Users/Rami/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1095.pk" 1760958819 12668 665961f38fea30f2843c644777c8ce8e ""
   "C:/Users/Rami/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1759489485 13286482 9bab1415fac290dd323c0faae035634f ""
   "C:/Users/Rami/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1651500229 2920 d63721872b8c77041b88e51b8f7c291d ""
@@ -110,12 +110,12 @@
   "C:/Users/Rami/AppData/Local/Programs/MiKTeX/tex/latex/tools/tabularx.sty" 1749468414 7243 a2c17f18e2c9b702b84fad03d5f9c78b ""
   "C:/Users/Rami/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/Rami/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "c:/Users/Rami/Downloads/PFE/CV/CV template/cv.tex" 1761046227 9522 b25aa7f078db485d3d95feb631cc12a6 ""
-  "cv.aux" 1761046229 808 142a330aac0be233e192c60907c0bea6 "pdflatex"
+  "c:/Users/Rami/Downloads/PFE/CV/CV Rami/cv.tex" 1774231317 8868 dc261b181e127aac995f9afd337fd9a9 ""
+  "cv.aux" 1774231318 808 142a330aac0be233e192c60907c0bea6 "pdflatex"
   "cv.bbl" 1761046147 486 76d65a242ec496c9b4361af646ff12cb "biber cv"
-  "cv.out" 1761046229 443 ff06e0ff744e3b2e0c3c9c240304643f "pdflatex"
-  "cv.run.xml" 1761046229 2296 b8f24f063b2e0944d4804aaf5bc774c7 "pdflatex"
-  "cv.tex" 1761046227 9522 b25aa7f078db485d3d95feb631cc12a6 ""
+  "cv.out" 1774231318 443 ff06e0ff744e3b2e0c3c9c240304643f "pdflatex"
+  "cv.run.xml" 1774231318 2296 b8f24f063b2e0944d4804aaf5bc774c7 "pdflatex"
+  "cv.tex" 1774231317 8868 dc261b181e127aac995f9afd337fd9a9 ""
   (generated)
   "cv.aux"
   "cv.bcf"

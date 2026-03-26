@@ -54,7 +54,7 @@
 \RequirePackage{color}
 \RequirePackage{graphicx}
 \usepackage[usenames,dvipsnames]{xcolor}
-\usepackage[scale=0.9]{geometry}
+\usepackage[scale=0.93]{geometry}
 
 %tabularx environment
 \usepackage{tabularx}
@@ -139,18 +139,11 @@
 %	TITLE
 %----------------------------------------------------------------------------------------
 
-% \begin{tabularx}{\linewidth}{ @{}X X@{} }
-% \huge{Your Name}\vspace{2pt} & \hfill \emoji{incoming-envelope} email@email.com \\
-% \raisebox{-0.05\height}\faGithub\ username \ | \
-% \raisebox{-0.00\height}\faLinkedin\ username \ | \ \raisebox{-0.05\height}\faGlobe \ mysite.com  & \hfill \emoji{calling} number
-% \end{tabularx}
-
 \begin{tabularx}{\linewidth}{@{} C @{}}
 \Huge{Mohamed Rami BRICK} \\[5pt]
 \vspace{3pt}
 \href{https://github.com/Rami-Brick}{\raisebox{-0.05\height}\faGithub\ Rami-Brick} \ $|$ \ 
 \href{https://linkedin.com/in/mohamed-rami-brick-b06484233}{\raisebox{-0.05\height}\faLinkedin\ Mohamed Rami Brick} \ $|$ \ 
-% \href{https://mysite.com}{\raisebox{-0.05\height}\faGlobe \ mysite.com} \ $|$ \ 
 \href{brickrami1@gmail.com}{\raisebox{-0.05\height}\faEnvelope \ brickrami1@gmail.com} \ $|$ \ 
 \href{tel:+216.58.228.859}{\raisebox{-0.05\height}\faMobile \ +216.58.228.859} \\
 \end{tabularx}
@@ -158,75 +151,66 @@
 %----------------------------------------------------------------------------------------
 % EXPERIENCE SECTIONS
 %----------------------------------------------------------------------------------------
-\vspace{12pt}
+\vspace{8pt}
 %Interests/ Keywords/ Summary
 \section{Résumé}
-Ingénieur en génie logiciel avec une expérience pratique en DevOps et développement full-stack. Compétent dans les environnements de développement collaboratif avec une approche proactive de la résolution de problèmes. Désireux de mettre à profit mon expertise en développement et DevOps pour contribuer à des équipes innovantes construisant des solutions logicielles évolutives et efficaces.
+Ingénieur en génie logiciel avec une expérience pratique en développement ERP Odoo 18, applications web full-stack et pratiques DevOps. Compétent dans la création de modules personnalisés, l'extension de modèles existants et le travail dans le cadre de spécifications techniques réglementées. Désireux de contribuer à des équipes développant des solutions ERP et logicielles métier évolutives.
 
+\vspace{2pt}
 %Experience
 \section{Expérience Professionnelle}
 
-\begin{jobshort}{Stage PFE | Fingenesis | Singapour}{Jan 2025 - Juil 2025}
+\begin{jobshort}{Développeur Logiciel (Prestataire) | Sobware | Tunisie}{Fév 2026 -- Présent}
+\item Développement de modules Odoo 18 pour le mandat de facturation électronique de la Loi de Finances 2026 en Tunisie, génération de XML conforme au format TEIF 1.8.8 à partir des données de facturation en utilisant Python et lxml.
+\item Extension des modèles Odoo et construction d'une architecture modulaire réutilisable suivant les conventions OCA (Odoo Community Association) avec tests unitaires complets.
+\end{jobshort}
+
+\begin{jobshort}{Stage PFE | Fingenesis | Singapour}{Jan 2025 -- Juil 2025}
 \item Développement d'une application web de centre de commande d'infrastructure utilisant FastAPI et React pour le monitoring et l'automatisation des opérations.
 \item Conception des workflows visuels, un panneau de contrôle GitLab et des dashboards MLOps. Déploiement de l'application via pipeline CI/CD avec Docker, Kubernetes et AWS ECR.
 \end{jobshort}
 
-\begin{jobshort}{Stage Ingénieur | Diva-software | Tunisie}{Juil 2024 - Sep 2024}
+\begin{jobshort}{Stage Ingénieur | Diva-software | Tunisie}{Juil 2024 -- Sep 2024}
 \item Développement d'un tableau de bord administratif pour une école maternelle en utilisant Laravel et Filament.
 \item Collaboration étroite avec le personnel pour faciliter les tâches administratives et utilisation de Git pour un contrôle de version et une gestion de code efficaces.
 \end{jobshort}
 
-\begin{jobshort}{Stage d'Immersion en entreprise | Proxym-It | Tunisie}{Juil 2023 - Aoû 2023}
-\item Apprentissage des fondamentaux de la stack MERN (MongoDB, Express.js, React, Node.js) et développement une interface de connexion avec un frontend avancé.
-\end{jobshort}
-
-\begin{jobshort}{Stage de Fin d'Études | Hutchinson | Tunisie}{Fév 2022 - Juin 2022}
-\item Amélioration des processus d'acquisition et de stockage de données pour optimiser la supervision et l'efficacité de production pour la solution ePartboard.
-\end{jobshort}
-  
 %Projects
 \section{Projets}
 
 \begin{jobshort}{Infra App}{}
 \item Conception d'un centre de commande d'infrastructure utilisant FastAPI et React pour automatiser les workflows de déploiement, le suivi des dépôts GitLab et des métriques de performance des modèles ML.
 \end{jobshort}
-\vspace{-1pt}
+
+\vspace{-4pt}
+
+\begin{jobshort}{Xledger}{}
+\item Conception d'une application web de gestion financière pour petites entreprises avec suivi des transactions par catégorie, tableaux de bord en temps réel, contrôle d'accès basé sur les rôles et export CSV.
+\item Développement avec React, TypeScript et Supabase (PostgreSQL avec Row Level Security). Déployée en tant que PWA.
+\end{jobshort}
+
+\vspace{-4pt}
+
 \begin{jobshort}{Complexe-Dhouha}{}
 \item Création d'une interface pour une école maternelle afin de faciliter leurs tâches administratives et leur gestion.
-\end{jobshort}
-\vspace{-1pt}
-\begin{jobshort}{Sportify}{}
-\item Création d'une plateforme de réservation d'établissements sportifs (terrains de football, courts de tennis, etc.)
 \end{jobshort}
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION
 %----------------------------------------------------------------------------------------
-\vspace{-8pt}
 \section{Formation}
 \begin{tabularx}{\linewidth}{@{}l X@{}}	
-2022 - 2025 & Ingénieur en Génie Logiciel à \textbf{l'école d'ingénieurs Esprit} \\
+2022 -- 2025 & Ingénieur en Génie Logiciel à \textbf{l'école d'ingénieurs Esprit} \\
 
-2019 - 2022 & Licence en Systèmes Embarqués à \textbf{l'ISSAT Sousse} \\ 
-
-2015 - 2019 & Baccalauréat au \textbf{Lycée secondaire Hammam Sousse 1, Tunisie} \\
+2019 -- 2022 & Licence en Systèmes Embarqués à \textbf{l'ISSAT Sousse} \\
 \end{tabularx}
-
-%----------------------------------------------------------------------------------------
-%	PUBLICATIONS
-%----------------------------------------------------------------------------------------
-% \section{Publications}
-% \begin{refsection}[citations.bib]
-% \nocite{*}
-% \printbibliography[heading=none]
-% \end{refsection}
 
 %----------------------------------------------------------------------------------------
 %	SKILLS
 %----------------------------------------------------------------------------------------
 \section{Compétences}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-Compétences Techniques & \normalsize{GitLab CI/CD, Docker, Kubernetes, MERN Stack, FastAPI, Laravel, Git}\\
+Compétences Techniques & \normalsize{Python, Odoo 18, PostgreSQL, lxml/XML, React, TypeScript, FastAPI, Laravel, Docker, CI/CD, Git}\\
 Langues & \normalsize{Anglais (courant), Français (courant), Arabe (natif), Espagnol (notions)}\\
 Qualités & \normalsize{Communicateur efficace, Apprentissage rapide, Adaptable, Orienté défis}\\
 Prix/Activités & \normalsize{\href{https://drive.google.com/file/d/16UhAiNxRB6kH4zVj_1JtAkfX1AmlOMHL/view}{Participation au bal de projet 2023 et atteinte de la phase finale}}\\
