@@ -1,11 +1,11 @@
 # Fdb version 4
-["biber cv FR"] 1761045866.71459 "cv FR.bcf" "cv FR.bbl" "cv FR" 1774231672.11066 0
-  "cv FR.bcf" 1774231671 108108 206b9afe324a5c6460804ea9f1d5dfae "pdflatex"
+["biber cv FR"] 1774535897.54293 "cv FR.bcf" "cv FR.bbl" "cv FR" 1774535941.17301 2
+  "cv FR.bcf" 0 -1 0 "pdflatex"
   (generated)
   "cv FR.bbl"
   "cv FR.blg"
   (rewritten before read)
-["pdflatex"] 1774231670.73713 "c:/Users/Rami/Downloads/PFE/CV/CV Rami/cv FR.tex" "cv FR.pdf" "cv FR" 1774231672.11139 0
+["pdflatex"] 1774231670.73713 "c:/Users/Rami/Downloads/PFE/CV/cv/cv FR.tex" "cv FR.pdf" "cv FR" 1774231672.11139 0
   "C:/Users/Rami/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1771271733 83609 ebbc432e6cbbb238d39535255db2c8bd ""
   "C:/Users/Rami/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1095.pk" 1760958819 12668 665961f38fea30f2843c644777c8ce8e ""
   "C:/Users/Rami/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1759489485 13286482 9bab1415fac290dd323c0faae035634f ""
@@ -111,10 +111,11 @@
   "C:/Users/Rami/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/Rami/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "c:/Users/Rami/Downloads/PFE/CV/CV Rami/cv FR.tex" 1774231670 9338 bf770f00780fb32828131100d6450e3f ""
-  "cv FR.aux" 1774231671 826 0d1ae35416b26c96caee1b105e89c533 "pdflatex"
-  "cv FR.bbl" 1761045868 486 76d65a242ec496c9b4361af646ff12cb "biber cv FR"
-  "cv FR.out" 1774231671 525 107b7dac8b8a338e6fa9a30ae09e988e "pdflatex"
-  "cv FR.run.xml" 1774231671 2331 1078a49c9daf5be4e91b254c67d0d2fd "pdflatex"
+  "c:/Users/Rami/Downloads/PFE/CV/cv/cv FR.tex" 0 -1 0 ""
+  "cv FR.aux" 0 -1 0 "pdflatex"
+  "cv FR.bbl" 1774535940 0 d41d8cd98f00b204e9800998ecf8427e "biber cv FR"
+  "cv FR.out" 0 -1 0 "pdflatex"
+  "cv FR.run.xml" 0 -1 0 "pdflatex"
   "cv FR.tex" 1774231670 9338 bf770f00780fb32828131100d6450e3f ""
   (generated)
   "cv FR.aux"

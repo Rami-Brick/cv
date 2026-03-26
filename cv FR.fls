@@ -1,6 +1,6 @@
-PWD c:\Users\Rami\Downloads\PFE\CV\CV Rami
+PWD c:\Users\Rami\Downloads\PFE\CV\cv
 INPUT C:\Users\Rami\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\Rami\Downloads\PFE\CV\CV Rami\cv FR.tex
+INPUT c:\Users\Rami\Downloads\PFE\CV\cv\cv FR.tex
 OUTPUT cv FR.log
 INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
@@ -178,14 +178,8 @@ INPUT .\cv FR.bbl
 INPUT .\cv FR.bbl
 INPUT .\cv FR.bbl
 INPUT cv FR.bbl
-INPUT .\cv FR.out
-INPUT .\cv FR.out
-INPUT cv FR.out
-INPUT cv FR.out
-OUTPUT cv FR.pdf
-INPUT .\cv FR.out
-INPUT .\cv FR.out
 OUTPUT cv FR.out
+OUTPUT cv FR.pdf
 INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr8.tfm
 INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr6.tfm
 INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi10.tfm
@@ -218,7 +212,6 @@ INPUT C:\Users\Rami\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\fontawesome5\f
 INPUT cv FR.aux
 INPUT .\cv FR.out
 INPUT .\cv FR.out
-INPUT cv FR.run.xml
 OUTPUT cv FR.run.xml
 INPUT C:\Users\Rami\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tcrm1095.pk
 INPUT C:\Users\Rami\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tcrm1095.pk
